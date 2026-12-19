@@ -1,0 +1,185 @@
+/* Стилі для всього сайту */
+
+body {
+  background-color: #fdeef3;
+  font-family: Verdana, Arial, sans-serif;
+  color: #3b2a33;
+  margin: 0;
+}
+
+h1, h2, .slogan, .quote {
+  font-family: Georgia, serif;
+}
+
+/* Шапка */
+.top {
+  background-color: #c2185b;
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+}
+.top h1 {
+  margin: 0;
+}
+.slogan {
+  font-style: italic;
+}
+
+/* Меню */
+.menu {
+  background-color: #880e4f;
+  text-align: center;
+  padding: 10px;
+}
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  padding: 6px 12px;
+}
+.menu a:hover {
+  background-color: #f48fb1;
+  color: #4a0a27;
+}
+
+/* Основний вміст */
+.page {
+  width: 85%;
+  max-width: 1000px;
+  margin: 25px auto;
+}
+.inner-nav {
+  background-color: white;
+  border: 1px dashed #c2185b;
+  padding: 8px 12px;
+}
+.block {
+  background-color: white;
+  border: 2px solid #f48fb1;
+  border-left: 8px solid #c2185b;
+  padding: 15px 25px;
+  margin: 20px 0;
+}
+.block h2 {
+  color: #c2185b;
+}
+.name {
+  color: #c2185b;
+  font-weight: bold;
+}
+.note {
+  color: #880e4f;
+  font-style: italic;
+}
+.quote {
+  font-size: 20px;
+  color: #880e4f;
+}
+
+/* Списки з власними маркерами */
+.dream-list {
+  list-style: none;
+}
+.dream-list li::before {
+  content: "\2665";
+  color: #e91e63;
+  margin-right: 10px;
+}
+.goals-list {
+  list-style: none;
+  counter-reset: num;
+  padding-left: 0;
+}
+.goals-list li {
+  counter-increment: num;
+  margin: 12px 0;
+}
+.goals-list li::before {
+  content: counter(num);
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  line-height: 28px;
+  text-align: center;
+  background-color: #c2185b;
+  color: white;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* Текст у колонки */
+.columns {
+  column-width: 280px;
+  column-gap: 35px;
+  column-rule: 1px solid #f48fb1;
+  background-color: white;
+  padding: 15px 25px;
+  border: 2px solid #f48fb1;
+}
+.columns h2 {
+  color: #c2185b;
+  font-size: 20px;
+  margin-top: 0;
+}
+
+/* Таблиця */
+.plan-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.plan-table th, .plan-table td {
+  border: 1px solid #c2185b;
+  padding: 8px;
+}
+.plan-table th {
+  background-color: #f8bbd0;
+}
+
+/* Галерея: фото накладаються одне на одне */
+.gallery {
+  position: relative;
+  height: 480px;
+}
+.photo {
+  position: absolute;
+  width: 280px;
+  height: 200px;
+  object-fit: cover;
+  border: 8px solid white;
+  box-shadow: 3px 3px 10px gray;
+}
+.p1 { left: 20px;  top: 20px;  z-index: 1; }
+.p2 { left: 200px; top: 90px;  z-index: 2; }
+.p3 { left: 400px; top: 30px;  z-index: 3; }
+.p4 { left: 300px; top: 230px; z-index: 4; }
+.photo:hover {
+  z-index: 10;
+}
+
+/* Кнопки та форма */
+.btn {
+  background-color: #c2185b;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  cursor: pointer;
+}
+fieldset {
+  border: 2px solid #f48fb1;
+}
+legend {
+  color: #c2185b;
+  font-weight: bold;
+}
+
+/* Підвал */
+.bottom {
+  background-color: #880e4f;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 30px;
+}
+.bottom a {
+  color: #f8bbd0;
+}

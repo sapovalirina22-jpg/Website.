@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Відгук про сайт</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <h1>Залиш відгук</h1>
+  <p class="slogan">Мені важлива твоя думка</p>
+</header>
+
+<nav class="menu">
+  <a href="index.html">Головна</a>
+  <a href="goals.html">Мої цілі</a>
+  <a href="gallery.html">Галерея мрій</a>
+  <a href="contact.html">Відгук</a>
+</nav>
+
+<main class="page">
+
+  <section class="block">
+    <form id="review-form" action="" method="post" name="review">
+      <fieldset>
+        <legend>Форма відгуку</legend>
+
+        <label for="user-name">Ваше ім'я:</label><br>
+        <input type="text" name="user_name" id="user-name" size="30" maxlength="50" placeholder="Введіть ім'я"><br><br>
+
+        <label for="user-mail">E-mail:</label><br>
+        <input type="text" name="user_mail" id="user-mail" size="30" placeholder="name@mail.com"><br><br>
+
+        Вам сподобався сайт?<br>
+        <label><input type="radio" name="like" value="yes" checked> Так</label>
+        <label><input type="radio" name="like" value="no"> Ні</label><br><br>
+
+        Що було цікаво?<br>
+        <label><input type="checkbox" name="int1" value="goals"> Цілі</label>
+        <label><input type="checkbox" name="int2" value="photo"> Фото</label>
+        <label><input type="checkbox" name="int3" value="design"> Дизайн</label><br><br>
+
+        <label for="rate">Оцінка:</label>
+        <select name="rate" id="rate">
+          <option value="5" selected>5 – відмінно</option>
+          <option value="4">4 – добре</option>
+          <option value="3">3 – нормально</option>
+          <option value="2">2 – слабко</option>
+        </select><br><br>
+
+        <label for="comment">Ваш коментар:</label><br>
+        <textarea name="comment" id="comment" cols="40" rows="5"></textarea><br><br>
+
+        <input type="submit" value="Відправити" class="btn">
+        <input type="reset" value="Очистити" class="btn">
+      </fieldset>
+    </form>
+    <p id="form-result" class="note"></p>
+  </section>
+
+</main>
+
+<footer class="bottom">
+  <p>© Шаповал Ірина, 2026</p>
+  <p><a href="index.html">На головну</a></p>
+</footer>
+
+<script src="js/script.js" charset="UTF-8"></script>
+</body>
+</html>
